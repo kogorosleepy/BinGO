@@ -11,7 +11,9 @@ constexpr std::initializer_list<const char *> binClasses[] = {
     {"general", "organic"},                  // Bin 3 (General)
     {},                                      // Bin 4 (unused)
 };
-//Arduino
+
+
+
 inline uint8_t binForClass(const char *name) {
   uint8_t match = 0;
   for (uint8_t i = 0; i < 4; ++i) {
